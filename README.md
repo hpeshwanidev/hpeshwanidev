@@ -7,7 +7,7 @@
 
 - 💻 Software Engineering student with strong foundations in OOP, databases, and cloud technologies.  
 - 🔧 Skilled in building scalable backend & full-stack applications using Java, Spring Boot, React, Node.js, and SQL.  
-- 🧪 12-month Software QA Developer Intern at SOTI with experience in automation, CI/CD, and cloud-based systems.  
+- 🧪 12-month Software Developer Intern at SOTI with experience in Java, Object-oriented Programming, CI/CD, and cloud-based systems.  
 - 🚀 Comfortable with Agile development, API integration, component-based UI, and backend architecture.  
 - ☁️ Hands-on with AWS, Azure, GitHub Actions, Jenkins, PostgreSQL, and MongoDB.  
 - 🤝 Passionate about writing clean code, solving engineering problems, and collaborating on impactful projects.  
